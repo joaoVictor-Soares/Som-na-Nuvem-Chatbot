@@ -1,0 +1,42 @@
+version: "3.1"
+
+stories:
+
+- story: fluxo de suporte direto
+  steps:
+  - intent: cumprimentar
+  - action: utter_cumprimentar
+
+
+- story: usuario afirma precisar de ajuda antes de relatar problema
+  steps:
+  - intent: cumprimentar
+  - action: utter_cumprimentar
+  - intent: afirmar
+  - action: utter_afirmar
+
+- story: solicitacao de humano direto
+  steps:
+  - intent: cumprimentar
+  - action: utter_cumprimentar
+  - intent: chamar_humano
+  - action: action_chamar_humano 
+
+- story: usuario nega ajuda adicional e encerra
+  steps:
+  - intent: negar
+  - action: utter_negar
+  - intent: despedir
+  - action: utter_despedir
+
+- story: despedida direta
+  steps:
+  - intent: despedir
+  - action: utter_despedir
+
+- story: solicitacao de humano apos saudacao
+  steps:
+  - intent: cumprimentar
+  - action: utter_cumprimentar
+  - intent: chamar_humano
+  - action: action_chamar_humano

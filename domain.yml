@@ -1,0 +1,58 @@
+version: "3.1"
+
+intents:
+  - cumprimentar
+  - agradecer
+  - perguntar_problema
+  - negar
+  - despedir
+  - afirmar
+  - chamar_humano
+
+entities:
+  - problema
+
+slots:
+  problema:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: problema
+  acao:           
+    type: text
+    mappings:
+      - type: custom
+
+responses:
+  utter_cumprimentar:
+  - text: "Olá, bem vindo ao Chatbot do Som na Nuvem! Como posso te ajudar?"
+
+  utter_perguntar_problema:
+  - text: "Me conte seu problema:"
+
+  utter_recomendar_solucao:
+  - text: "Para resolver o problema: {problema}, recomendo as seguintes ações: {acao}"
+
+  utter_negar:
+  - text: "Te ajudo em algo mais?"
+
+  utter_iamabot:
+  - text: "Eu sou um Chatbot criado em Rasa."
+
+  utter_agradecer:
+  - text: "Por nada! espero que o problema tenha sido resolvido"
+
+  utter_afirmar:
+  - text: "Ótimo, qual o seu problema?"
+
+  utter_despedir:
+  - text: "Até mais! Caso tenha um novo problema, não hesite em chamar"
+
+actions:
+  - action_fornecer_suporte
+  - action_chamar_humano
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

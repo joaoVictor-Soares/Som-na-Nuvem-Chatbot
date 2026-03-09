@@ -1,0 +1,87 @@
+version: "3.1"
+
+nlu:
+- intent: cumprimentar
+  examples: |
+    - oi
+    - Oi
+    - Olá
+    - ola
+    - olá
+    - Bom dia
+    - bom dia
+    - Boa Tarde
+    - boa tarde
+    - Boa Noite
+    - boa noite
+    - chat
+    - eai
+    - e aí
+    - tudo bem?
+    - Tudo bem?
+
+- intent: agradecer
+  examples: |
+    - obrigado
+    - Obrigado
+    - muito obrigado
+    - agradeço
+    - agrdece
+    - valeu
+    - salvou
+
+- intent: perguntar_problema
+  examples: |
+    - não consigo entrar na minha [conta](problema)
+    - esqueci a senha da [conta](problema)
+    - minha [conta](problema) sumiu
+    - estou com a conta [bloqueada](problema)
+    - acesso [bloqueado](problema)
+    - não consigo ouvir [musica](problema)
+    - erro na [musica](problema)
+    - quero mudar meu [plano](problema)
+    - problemas com o [plano](problema) de assinatura
+    - o app não [abre](problema)
+    - aplicativo não [abre](problema) de jeito nenhum
+    - quero uma conta [nova](problema)
+    - cadastrar conta [nova](problema)
+
+- intent: negar
+  examples: |
+    - não
+    - não, obrigado
+    - não quero
+    - não funciona
+    - me de uma nova solução
+
+
+- intent: despedir
+  examples: |
+    - tchau
+    - até mais
+    - até uma próxima
+    - adeus
+    - até logo
+
+- intent: afirmar
+  examples: |
+    - sim
+    - quero
+    - pode ser
+    - por favor
+    - eu quero
+    - quero sim
+
+- intent: chamar_humano
+  examples: |
+    - quero falar com um atendente
+    - chamar humano
+    - passar para um atendente
+    - suporte humano
+    - falar com uma pessoa
+
+- intent: bot_challenge
+  examples: |
+    - quem é você?
+    - você é um robô?
+    - você é humano?

@@ -1,0 +1,23 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohuTS3oCgzF8hOLKqtjQUAtm8ehQ==": "utter_cumprimentar",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohuTS3oCgzF8hOLKolYFRpSUlqUTyKDgLmxQIAFyo9lw==": "action_listen",
+    "eJyljkEKwCAMBL+SB/QFfqUUsRKKoFFi0ov491raS08eetuB3WHX1hdohfG0zkvIZKA9wZJLaOCFGKogja5W5NEJNFAMeE2FQxrZcZ+oVATZfha/fJNrBfnQ22ML5z1icr1vF310XN0=": "action_fornecer_suporte",
+    "eJyljkEKwzAMBL/iB/QF/kopxjWbYohlIUu5mPy9Ku2lpwRy24HdYe9zv4XJgi3lorVTDPMbEuWGGH6w1qEg79qAeKeSo8ZQrLHU5jnLfqAyVUj6W1zyHVxjyMs+nsTSnytaPilcuhCKXx3GXRTn1I83xkaAWQ==": "utter_recomendar_solucao",
+    "eJytj1EKwzAMQ6+SA+wEuUoZwUu9EUjs4Nj7Cb37PLqffbWw/UkgPaRlbpcwu+AzQdbCFMPcRSJoGMPH1DIUybM2UDxTyK3GkK11Kc01yHaAMlWU9NX4iXcwraM87M1JXfhWscFJ4J2FMPvUYZ1F8R/o/btgZv+2enFwtQx8jn19AVOnpDs=": "action_listen",
+    "eJytkEEKwzAMBL/iB/QF/kooxnXUYLAlI0u9mPy9Cuklh5JCc1vBatjdaaw3NxrDK8QkmdC7sYuAsYJ3n6PkLoDm1Q5snox2indJa+NcTUdeT1AqAhwOH3/xTqI14EU3TmhMjwI1/gh8EiMki9q1EQtcgd67MySybrM9diqaIl0Y+9sOCMu25f0NaFS+BQ==": "utter_negar",
+    "eJytkUEKAyEMRa/iAXoCr1KKWJsOgiYSk25k7t4Uu+limIHOLh9+Hv8n17Fe3GgMrxCTZELvxhwCxgrefUXJXQDNqx3YPBlNindJa+NcbY687qBUBDj8bPzF24nWgBf9cEJjuheo8SDwSYyQLGrXRixwBnp2Z0hk3R622KloinRi7K07ICxHfzOtW4TbG6eK1wM=": "action_listen",
+    "eJytkVEKAyEMRK/iAXoCr1KKWJ0uwmokan9k794U+7MfxaXdvwxMHjPJtW8X1TPjaayrgZJWfQwm2QitPmINpSKJtxWweEISWbVyLWYOUWbL2wTVagWb3cZfvEm0DF7am2My031FtAeBD+IEJ1FLy8QVZ6BHd4Yj6eZlsdDanKUTY3+7Q8Jy9DfD+hthksKjZPggmNsLDwDyEA==": "utter_despedir",
+    "eJytkVEKwjAMhq/SA3iCXUWk1O53FNampKkvY3c3Mhn4oC26twT+fHxJzst6Mktm3K3zEigNZtkKm1zEYF7NHIogabYWsGZC0lYG42vMHKLWjtcGqoqA7dvEX7yGWgZP9cmxmek6I7pO4I04watqqZlYcAR6253hSXcbdbDQXL2jA7U/3SFh6v3NFv2N0LAYUTLG0Cmyp79wLg8I3g2j": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohJbW4IDUls6i2NhYAPmwcvg==": "utter_despedir",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohJbW4IDUls6iWgDGlJSWpRfFw1XjMiQUANbY4Qg==": "action_listen",
+    "eJyljkEKwCAMBL/iA/oCv1KKBAkoNFFi0ov49wrtpScPvc3C7rB7H5vrVfAKEDUX9q4/EBgIvXvDmZsiz641lNnJPKN6F42qZJoMMhYqU0UJn8Uv3+paAgIJyQi4jHHcryhapw==": "action_fornecer_suporte",
+    "eJyljkEKAyEMRa/iAXoCr1KKBMmg0ESJyWzEu09guunKQnf/wf+P/5zrEWYXPBNkrY1jmHdIDIQxfOBdhyJ71waKdyo7agzZqEslzyBrozJVlPS1+Mu3u1aAQFIxAm4/uo4mjNlfDutNFLfW1wW6D3vt": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohuTS3oCgzF8hOLKolYFRpSUlqUTyKDorMI+C0xLTMolyQKbEAlmNYNg==": "utter_afirmar",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohuTS3oCgzF8hOLKolYFRpSUlqUTyKDorMI+C0xLTMolxiXQVTjNuUWABfonLe": "action_listen",
+    "eJylj0EKgDAMBL/SB/iCfkWkRIkSMLXE1Evp362oB08Vve3CZJm0KTcmBcHNwaC0eGvSGZwHRmuuMtOq6AsbV5TCkC9VrRkiByEuGSRXpqIqintc/NqrqMFIwm+tbvjrSsUloEzx+MkFWfoZGXLudqJikiQ=": "action_fornecer_suporte",
+    "eJylj0EKQjEMRK/SA3iCXkWk1JIvhd80TFM35d/diLpw1aK7GZg8Xs7jOLkhoHuISXNl78YrBI6FvHuXPTcltm1vBNtktqrepV4EuViOOCaorkoIXxd/8SZqccsoq1af8a+UiYsQbv35UxDU604lLgK3CqZkgq1LhdIa+vIA3I61oA==": "utter_recomendar_solucao",
+    "eJytkFEKAjEMRK/SA3iCXkWkxJqVwrYpaeJP2bsbWffDrxb1bwYmj5mc+3ZyvTI+AkRJVLzruwgFMnr3NmtqgsWy2pAtk4pZ8S5qrpyyaeBtgFIR5PBx8RNvUA2WxHm21RH+ljLoUpHv+toUKtN1xQyTwIW4YLSCTSux4D/Q+2LGSPbnmx02WjUCzbEvT5CQ2YI=": "action_listen"
+  }
+}

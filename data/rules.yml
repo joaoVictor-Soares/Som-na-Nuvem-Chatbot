@@ -1,0 +1,31 @@
+version: "3.1"
+
+rules:
+
+- rule: Responder a despedidas
+  steps:
+  - intent: despedir
+  - action: utter_despedir
+
+- rule: Responder quando o usuário agradecer
+  steps:
+  - intent: agradecer
+  - action: utter_agradecer
+
+- rule: Identificar-se como bot
+  condition:
+  - active_loop: null 
+  steps:
+  - intent: bot_challenge 
+  - action: utter_iamabot
+
+- rule: Fornecer suporte sempre que um problema for detectado
+  steps:
+  - intent: perguntar_problema
+  - action: action_fornecer_suporte
+  - action: utter_recomendar_solucao
+
+- rule: Responder a negações
+  steps:
+  - intent: negar
+  - action: utter_negar
