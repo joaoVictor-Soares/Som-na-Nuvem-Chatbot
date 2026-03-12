@@ -34,12 +34,36 @@ class ActionFornecerSuporte(Action):
             return []
             
         solucoes_por_problema = {
-            "conta": ["redefinir senha", "verificar e-mail de confirmação", "limpar cache do navegador"],
-            "bloqueada": ["entrar em contato com o financeiro", "verificar termos de uso", "aguardar 24h para desbloqueio"],
-            "musica": ["verificar conexão de internet", "atualizar o app", "checar se o dispositivo de áudio está conectado"],
-            "plano": ["acessar aba 'Assinatura'", "verificar validade do cartão", "consultar tabela de preços"],
-            "abre": ["reinstalar o aplicativo", "verificar atualizações do sistema", "reiniciar o aparelho"],
-            "nova": ["clicar em 'Cadastre-se'", "usar uma conta Google/Facebook", "confirmar identidade via SMS"]
+            "conta": [
+                "redefinir senha. Dica: https://suporte.com/senha", 
+                "verificar e-mail de confirmação. Dica: https://suporte.com/confirmacao", 
+                "limpar cache do navegador. Dica: https://suporte.com/cache"
+            ],
+            "bloqueada": [
+                "entrar em contato com o financeiro. Suporte: https://suporte.com/financeiro", 
+                "verificar termos de uso. Suporte: https://suporte.com/termos", 
+                "aguardar 24h para desbloqueio. Suporte: https://suporte.com/status"
+            ],
+            "musica": [
+                "verificar conexão de internet. Ajuda: https://suporte.com/conexao", 
+                "atualizar o app. Ajuda: https://suporte.com/update", 
+                "checar se o dispositivo de áudio está conectado. Ajuda: https://suporte.com/audio"
+            ],
+            "plano": [
+                "acessar aba 'Assinatura'. Info: https://suporte.com/assinatura", 
+                "verificar validade do cartão. Info: https://suporte.com/pagamentos", 
+                "consultar tabela de preços. Info: https://suporte.com/precos"
+            ],
+            "abre": [
+                "reinstalar o aplicativo. Técnico: https://suporte.com/reinstalar", 
+                "verificar atualizações do sistema. Técnico: https://suporte.com/sistema", 
+                "reiniciar o aparelho. Técnico: https://suporte.com/reset"
+            ],
+            "nova": [
+                "clicar em 'Cadastre-se'. Registro: https://suporte.com/cadastro", 
+                "usar uma conta Google/Facebook. Registro: https://suporte.com/social", 
+                "confirmar identidade via SMS. Registro: https://suporte.com/sms"
+            ]
         }
 
         return solucoes_por_problema.get(problema.lower(), [])
